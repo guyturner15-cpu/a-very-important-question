@@ -1,6 +1,11 @@
 # a-very-important-question
 
-A tiny one-page joke invitation (`index.html`). Everything is in that one file: inline CSS and JS, no build step, no frameworks.
+Two tiny one-page sites live here:
+
+- `index.html`: the joke lunch invitation (sections 1 and 2 below).
+- `for-stink/`: the lilies (section 3, at the end).
+
+The invitation is a tiny one-page joke (`index.html`). Everything is in that one file: inline CSS and JS, no build step, no frameworks.
 
 ## 1. Get the email working (Web3Forms, free)
 
@@ -44,3 +49,15 @@ The page sets `noindex` so search engines skip it. The link preview shows "a ver
 ### Alternative: Netlify Drop
 
 Go to <https://app.netlify.com/drop> and drag in a folder that contains `index.html`. You get a `*.netlify.app` link right away. Create a free account to keep it, because unclaimed drops expire after about an hour.
+
+## 3. for stink (the lilies)
+
+`for-stink/index.html` is the gift page. Like the invitation, it is one file with inline CSS and JS, no build step and no external requests. `for-stink/og.jpg` sits next to it and is the picture in the link preview.
+
+What happens: a terminal types "hi stink", Dexter sits by the button, and pressing enter starts a code rain. The rain settles into the real flower code (`bloom.js`, in the left panel), and that code runs and draws three stargazer lilies stroke by stroke. Then the flowers sway, a tap or drag sends a gust, and the last lines fade in.
+
+- **Link:** once `main` is published on GitHub Pages (section 2), it's at <https://guyturner15-cpu.github.io/a-very-important-question/for-stink/>.
+- **Music (optional):** put an mp3 called `song.mp3` in `for-stink/`. It fades in when she presses enter, and a small mute button appears in the top right corner. Without the file the page stays quiet.
+- **Reduce Motion:** if her phone has Reduce Motion on, she skips the rain and the drawing and gets the finished bouquet, swaying gently.
+- **Link preview:** `og:url`, `og:image` and `twitter:image` in the `<head>` use the GitHub Pages address. If you host the folder somewhere else, change those three to the new address so the preview keeps its picture.
+- **Netlify Drop:** drag the `for-stink` folder itself (not the whole repo) onto <https://app.netlify.com/drop>.
