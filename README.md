@@ -52,12 +52,12 @@ Go to <https://app.netlify.com/drop> and drag in a folder that contains `index.h
 
 ## 3. for stink (the lilies)
 
-`for-stink/index.html` is the gift page. Like the invitation, it is one file with inline CSS and JS, no build step and no external requests. `for-stink/og.jpg` sits next to it and is the picture in the link preview.
+`for-stink/index.html` is the gift page. Like the invitation, it is one file with inline CSS and JS, no build step and no external requests. Two pictures sit next to it: `door.jpg` is the link preview (Dexter at the door, so the flowers stay a surprise), and `still.jpg` is a still of the bouquet that only shows if her browser can't run WebGL.
 
 What happens: a terminal types "hi stink", Dexter sits by the button, and pressing enter starts a code rain. The rain settles into the real flower code (`bloom.js`, in the left panel), and that code runs and draws three stargazer lilies stroke by stroke. Then the flowers sway, a tap or drag sends a gust, and the last lines fade in.
 
 - **Link:** once `main` is published on GitHub Pages (section 2), it's at <https://guyturner15-cpu.github.io/a-very-important-question/for-stink/>.
 - **Music (optional):** put an mp3 called `song.mp3` in `for-stink/`. It fades in when she presses enter, and a small mute button appears in the top right corner. Without the file the page stays quiet.
 - **Reduce Motion:** if her phone has Reduce Motion on, she skips the rain and the drawing and gets the finished bouquet, swaying gently.
-- **Link preview:** `og:url`, `og:image` and `twitter:image` in the `<head>` use the GitHub Pages address. If you host the folder somewhere else, change those three to the new address so the preview keeps its picture.
+- **Link preview:** `og:image` and `twitter:image` in the `<head>` use the GitHub Pages address. If you host the folder somewhere else, change those two to the new address so the preview keeps its picture. Apps like Instagram remember a link's preview for a while, so if an old preview sticks, add something to the end of the link (for example `?from=dexter`) to get a fresh one.
 - **Netlify Drop:** drag the `for-stink` folder itself (not the whole repo) onto <https://app.netlify.com/drop>.
